@@ -26,3 +26,8 @@ elif data== "dataset":
     st.selectbox("enter your city",["mdu","pmk","rmd","che","cmb"])
     st.multiselect("enter skills:",options=["java","python","c","c++","html"])
     st.file_uploader("upload resume")
+
+elif data=="report":
+    st.write("you want to download report ")
+    st.header("clikc download")
+    button=st.button("Download")
