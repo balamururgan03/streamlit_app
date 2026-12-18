@@ -31,3 +31,4 @@ elif data=="report":
     st.write("you want to download report ")
     st.header("clikc download")
     button=st.button("Download")
+    st.write ("successfully downloaded")
